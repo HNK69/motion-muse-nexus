@@ -6,7 +6,7 @@ export function Services() {
   return (
     <Section id="services">
       <Reveal>
-        <SectionLabel index="05">Services</SectionLabel>
+        <SectionLabel index="06">Services</SectionLabel>
       </Reveal>
 
       <ul className="mt-14 grid gap-px border border-hairline bg-hairline sm:grid-cols-2 lg:grid-cols-3">

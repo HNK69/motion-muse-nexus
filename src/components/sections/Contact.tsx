@@ -25,6 +25,12 @@ export function Contact() {
         className="display mt-12 text-[clamp(2.75rem,12vw,11rem)]"
       />
 
+      <Reveal delay={0.08}>
+        <p className="mt-8 max-w-xl font-serif text-xl italic text-muted-foreground sm:text-2xl">
+          Available for brand campaigns, high-retention reels, and commercial edits worldwide.
+        </p>
+      </Reveal>
+
       <ul className="mt-16 grid gap-px border border-hairline bg-hairline sm:grid-cols-2 lg:grid-cols-4">
         {CHANNELS.map((channel, i) => (
           <Reveal as="li" key={channel.id} delay={i * 0.06}>

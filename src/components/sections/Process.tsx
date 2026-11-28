@@ -6,7 +6,7 @@ export function Process() {
   return (
     <Section id="process">
       <Reveal>
-        <SectionLabel index="07">Creative Process</SectionLabel>
+        <SectionLabel index="08">Creative Process</SectionLabel>
       </Reveal>
 
       <ol className="mt-14 border-t border-hairline">

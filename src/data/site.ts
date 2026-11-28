@@ -15,6 +15,27 @@ export type Project = {
   aspect?: "portrait" | "landscape" | "square";
 };
 
+export type PublishedCampaign = {
+  id: string;
+  title: string;
+  category: string;
+  filterGroup: "brand" | "ai" | "cinematic";
+  platform: "Instagram";
+  account: string;
+  collaboration?: string;
+  viewsValue: number;
+  viewsSuffix: string;
+  viewsLabel: string;
+  description: string;
+  /** Published Instagram reel URL. */
+  url: string;
+  /** Instagram reel shortcode for in-portfolio embed playback. */
+  reelId: string;
+  /** Optional local MP4 path if you want native HTML5 playback instead of embed. */
+  video?: string;
+  featured?: boolean;
+};
+
 export type Service = {
   id: string;
   title: string;
@@ -55,11 +76,12 @@ export type Stat = {
 export const PERSON = {
   name: "H N Krupaal",
   shortName: "HN",
-  title: "Cinematic Video Editor • AI Creative",
-  tagline: "Crafting visuals that people remember.",
-  subtitle: "Creating cinematic edits enhanced with modern AI visuals.",
+  title: "Cinematic Video Editor • AI Visual Storyteller",
+  tagline: "Crafting visuals that hold attention and drive reach.",
+  subtitle:
+    "High-retention commercial reels, brand films, and AI-assisted edits — 620K+ organic views and counting.",
   about:
-    "I'm an engineering student and freelance video editor passionate about cinematic visuals, travel films, and creative storytelling through editing. I combine traditional editing techniques with modern AI tools to create graphics, visual elements, and unique creative sequences that elevate every project.",
+    "I'm a freelance video editor and AI creative crafting high-retention reels, commercial campaigns, and cinematic films for brands, agencies, and creators. By combining deliberate pacing, sound design, and AI-assisted visual sequences, I build edits that stop the scroll and deliver measurable reach.",
   email: "hnkrupaal@gmail.com",
   socials: {
     instagram: "https://www.instagram.com/hnkrupaal/",
@@ -80,12 +102,140 @@ export const DISCIPLINES = [
 ] as const;
 
 export const NAV_LINKS = [
-  { id: "work", label: "Work" },
+  { id: "work", label: "Social Work" },
+  { id: "showreel", label: "Showreel" },
   { id: "about", label: "About" },
   { id: "experience", label: "Experience" },
   { id: "services", label: "Services" },
   { id: "contact", label: "Contact" },
 ] as const;
+
+export const PUBLISHED_CAMPAIGNS: PublishedCampaign[] = [
+  {
+    id: "we-bangalore-lulu-mall",
+    title: "We Bangalore × Lulu Mall Bengaluru",
+    category: "Cultural Brand Campaign",
+    filterGroup: "brand",
+    platform: "Instagram",
+    account: "@we.bangalore",
+    collaboration: "Lulu Mall Bengaluru",
+    viewsValue: 100,
+    viewsSuffix: "K+",
+    viewsLabel: "100K+ Views",
+    description:
+      "High-retention cultural campaign edit for Lulu Mall Bengaluru, blending rhythmic pacing and community storytelling to celebrate Karnataka's heritage.",
+    url: "https://www.instagram.com/share/GdxupJlvA",
+    reelId: "DfNMj7mh7wX",
+    featured: true,
+  },
+  {
+    id: "beyond-bangalore-nandi-temple",
+    title: "Beyond Bangalore – Basavanagudi Nandi Temple",
+    category: "Heritage & Cultural Storytelling",
+    filterGroup: "cinematic",
+    platform: "Instagram",
+    account: "@beyond.bangalore",
+    viewsValue: 100,
+    viewsSuffix: "K+",
+    viewsLabel: "100K+ Views",
+    description:
+      "Cultural storytelling reel exploring the legend of Bengaluru's Basavanagudi Nandi Temple and the historic Kadalekai Parishe groundnut fair.",
+    url: "https://www.instagram.com/share/EIjmc0HUi",
+    reelId: "DfD53vpTl-Q",
+    featured: true,
+  },
+  {
+    id: "beyond-bangalore-anushree",
+    title: "Beyond Bangalore – City Portrait",
+    category: "Editorial City Reel",
+    filterGroup: "cinematic",
+    platform: "Instagram",
+    account: "@beyond.bangalore",
+    viewsValue: 90,
+    viewsSuffix: "K+",
+    viewsLabel: "90K+ Views",
+    description:
+      "Fast-paced editorial reel capturing Bengaluru's energy and personality, edited for high organic shareability and retention.",
+    url: "https://www.instagram.com/share/F91bU2DAy",
+    reelId: "De9fxmbRtYb",
+  },
+  {
+    id: "nam-bengaluru-organic-world",
+    title: "NAM Bengaluru × The Organic World",
+    category: "Promotional Campaign",
+    filterGroup: "brand",
+    platform: "Instagram",
+    account: "@nam.bengaluru",
+    collaboration: "@theorganicworldindia",
+    viewsValue: 75,
+    viewsSuffix: "K+",
+    viewsLabel: "75K+ Views",
+    description:
+      "Commercial brand reel for sustainable retailer The Organic World — structured with fast visual hooks, clean product framing, and crisp sound sync.",
+    url: "https://www.instagram.com/share/DqgHzobJ2",
+    reelId: "DfR0ohgTxrC",
+  },
+  {
+    id: "beyond-bangalore-traffic",
+    title: "Beyond Bangalore – Bengaluru Traffic",
+    category: "AI-Assisted Motion Storytelling",
+    filterGroup: "ai",
+    platform: "Instagram",
+    account: "@beyond.bangalore",
+    viewsValue: 75,
+    viewsSuffix: "K+",
+    viewsLabel: "75K+ Views",
+    description:
+      "AI-assisted edit and motion-led visual storytelling breaking down Bengaluru's urban traffic and adaptive signal systems for mass social reach.",
+    url: "https://www.instagram.com/share/Gdm3UU5I3",
+    reelId: "Df1lSrrRRTA",
+  },
+  {
+    id: "beyond-bangalore-pink-line",
+    title: "Beyond Bangalore – Pink Line Metro",
+    category: "AI-Assisted Explainer",
+    filterGroup: "ai",
+    platform: "Instagram",
+    account: "@beyond.bangalore",
+    viewsValue: 65,
+    viewsSuffix: "K+",
+    viewsLabel: "65K+ Views",
+    description:
+      "AI-assisted visual explainer covering 5 key facts about Bengaluru's Pink Line Metro, pairing generated visual sequences with tight informational pacing.",
+    url: "https://www.instagram.com/share/FRsoCwT7U",
+    reelId: "Df1A0ayx4Qc",
+  },
+  {
+    id: "beyond-bangalore-history",
+    title: "Beyond Bangalore – Bengaluru History",
+    category: "AI-Assisted Visual Storytelling",
+    filterGroup: "ai",
+    platform: "Instagram",
+    account: "@beyond.bangalore",
+    viewsValue: 60,
+    viewsSuffix: "K+",
+    viewsLabel: "60K+ Views",
+    description:
+      "AI-assisted visual narrative tracing Bengaluru's origins through its two historic urban centres — built to make complex local history binge-worthy.",
+    url: "https://www.instagram.com/share/H_3gXIoyF",
+    reelId: "Df3uhAJx6lr",
+  },
+  {
+    id: "beyond-bangalore-cinematic",
+    title: "Beyond Bangalore – Cinematic Bengaluru",
+    category: "Cinematic City Film",
+    filterGroup: "cinematic",
+    platform: "Instagram",
+    account: "@beyond.bangalore",
+    viewsValue: 55,
+    viewsSuffix: "K+",
+    viewsLabel: "55K+ Views",
+    description:
+      "Atmospheric cinematic reel showcasing Bengaluru's mood, architecture, and rhythm through deliberate color grading and sound design.",
+    url: "https://www.instagram.com/share/GphAf0s6H",
+    reelId: "Df6uhNvoAfX",
+  },
+];
 
 /** Replace each `video` file with the real export of the same name. */
 export const PROJECTS: Project[] = [
@@ -130,16 +280,6 @@ export const PROJECTS: Project[] = [
     description: "Emblem title reveal and cinematic motion sequence crafted for RNSIT Department of MBA flagship event.",
   },
   {
-    id: "brand-reel",
-    title: "POV: The Dress",
-    category: "Fashion Reel",
-    year: "2026",
-    video: "/videos/brand-reel.mp4",
-    poster: "/thumbnails/brand-reel.jpg",
-    aspect: "portrait",
-    description: "Vibrant vertical fashion reel featuring dynamic title integration, color-graded aesthetic, and modern lifestyle pacing.",
-  },
-  {
     id: "wayanad-safar",
     title: "Wayanad Safar",
     category: "Travel Reel",
@@ -150,14 +290,14 @@ export const PROJECTS: Project[] = [
     description: "High-energy motorcycle expedition across misty forest hills, graded with punchy tones in full 9:16 portrait format.",
   },
   {
-    id: "fdp-academic",
-    title: "AI Academic Excellence",
-    category: "Academic Promo",
+    id: "hamleys-brand-reel",
+    title: "Hamleys — Brand Reel",
+    category: "Commercial",
     year: "2026",
-    video: "/videos/fdp-academic.mp4",
-    poster: "/thumbnails/fdp-academic.jpg",
+    video: "/videos/hamleys.mp4",
+    poster: "/thumbnails/hamleys.jpg",
     aspect: "portrait",
-    description: "Official portrait promotional video for RNSIT Faculty Development Programme on AI-driven academic research.",
+    description: "Vibrant vertical commercial reel for Hamleys featuring dynamic pacing, playful retail storytelling, and crisp sound sync.",
   },
   {
     id: "brocode-commercial",
@@ -172,9 +312,9 @@ export const PROJECTS: Project[] = [
 ];
 
 export const STATS: Stat[] = [
+  { id: "views", value: 620, suffix: "K+", label: "Organic views across featured reels" },
   { id: "projects", value: 50, suffix: "+", label: "Projects delivered" },
-  { id: "brands", value: 4, suffix: "+", label: "Brands & Platforms" },
-  { id: "agency", value: 1, label: "Creative agency" },
+  { id: "brands", value: 6, suffix: "+", label: "Brands, agencies & platforms" },
   { id: "college", value: 6, suffix: "+", label: "Official college productions" },
 ];
 
@@ -209,10 +349,48 @@ export const EXPERIENCE: ExperienceItem[] = [
     tags: ["Commercial Edits", "Dynamic Motion Graphics", "Color Grading"],
   },
   {
+    id: "southside-studio",
+    company: "SouthSide Studio",
+    role: "Video Editor — Film Marketing & Campaigns",
+    period: "Campaign Collaborations",
+    description:
+      "Collaborated with SouthSide Studio, a Bengaluru-based film marketing and digital publicity agency, crafting high-impact video edits and social campaign creatives.",
+    logo: "/logos/southside-studio.webp",
+    tags: ["Film Marketing", "Social Campaigns", "Promotional Edits"],
+  },
+  {
+    id: "we-bangalore-lulu",
+    company: "We Bangalore × Lulu Mall Bengaluru",
+    role: "Campaign Video Editor",
+    period: "Published Collaboration",
+    description:
+      "Edited a cultural brand campaign for @we.bangalore in collaboration with Lulu Mall Bengaluru, celebrating Karnataka's heritage and community (100K+ views).",
+    logo: "/logos/lulu-mall.png",
+    tags: ["Cultural Campaign", "Brand Collaboration", "100K+ Views"],
+  },
+  {
+    id: "nam-bengaluru-organic",
+    company: "NAM Bengaluru × The Organic World",
+    role: "Promotional Video Editor",
+    period: "Published Collaboration",
+    description:
+      "Edited a promotional brand campaign for @nam.bengaluru in collaboration with @theorganicworldindia, built around crisp commercial pacing (75K+ views).",
+    tags: ["Promotional Campaign", "Retail Brand", "75K+ Views"],
+  },
+  {
+    id: "beyond-bangalore",
+    company: "Beyond Bangalore",
+    role: "AI-Assisted Video Editor & Storyteller",
+    period: "Published Series",
+    description:
+      "Produced AI-assisted visual, heritage, and cinematic reels for @beyond.bangalore across Bengaluru's culture, metro, traffic, and history (445K+ combined views).",
+    tags: ["AI-Assisted Editing", "Cinematic Reels", "445K+ Combined Views"],
+  },
+  {
     id: "rns-mba",
     company: "RNSIT (MBA Department)",
     role: "Lead Video Production & Editor",
-    period: "2023 — Present",
+    period: "2023 — 2026",
     description:
       "Directed aftermovies, official teasers, and high-energy live event coverage for flagship collegiate festivals and departmental programs.",
     logo: "/logos/rnsit-crest.png",

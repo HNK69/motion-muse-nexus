@@ -8,7 +8,7 @@ export function Stats() {
   return (
     <Section id="selected-work">
       <Reveal>
-        <SectionLabel index="03">Selected Work</SectionLabel>
+        <SectionLabel index="04">Selected Work</SectionLabel>
       </Reveal>
 
       <Reveal delay={0.1}>

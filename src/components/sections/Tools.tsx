@@ -13,7 +13,7 @@ export function Tools() {
   return (
     <Section id="tools">
       <Reveal>
-        <SectionLabel index="06">Tools</SectionLabel>
+        <SectionLabel index="07">Tools</SectionLabel>
       </Reveal>
 
       <ul

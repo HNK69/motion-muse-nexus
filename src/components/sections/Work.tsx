@@ -21,13 +21,13 @@ export function Work({ onSelect }: WorkProps) {
   });
 
   return (
-    <Section id="work">
+    <Section id="showreel">
       <Reveal>
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div>
-            <SectionLabel index="02">Featured Work</SectionLabel>
+            <SectionLabel index="03">Featured Showreel</SectionLabel>
             <p className="mt-2 max-w-md text-sm text-muted-foreground">
-              Eight curated pieces across cinematic landscape films, vertical reels, and brand edits.
+              Seven curated cuts across cinematic landscape films, brand reels, and commercial edits.
               Hover to preview; click for immersive playback.
             </p>
           </div>

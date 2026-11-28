@@ -13,6 +13,7 @@ import { Contact } from "@/components/sections/Contact";
 import { Experience } from "@/components/sections/Experience";
 import { Hero } from "@/components/sections/Hero";
 import { Process } from "@/components/sections/Process";
+import { PublishedWork } from "@/components/sections/PublishedWork";
 import { Services } from "@/components/sections/Services";
 import { Stats } from "@/components/sections/Stats";
 import { Testimonials } from "@/components/sections/Testimonials";
@@ -54,6 +55,7 @@ function Index() {
       <main>
         <Hero />
         <About />
+        <PublishedWork />
         <Work onSelect={setSelectedProject} />
         <Stats />
         <Experience />

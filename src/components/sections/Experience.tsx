@@ -6,17 +6,17 @@ export function Experience() {
   return (
     <Section id="experience">
       <Reveal>
-        <SectionLabel index="04">Experience & Worked With</SectionLabel>
+        <SectionLabel index="05">Experience &amp; Worked With</SectionLabel>
       </Reveal>
 
-      {/* Unified Experience & Collaborations List */}
-      <div className="mt-12 space-y-5">
+      {/* Compact 2-Column Experience & Collaborations Grid */}
+      <div className="mt-10 grid gap-4 md:grid-cols-2">
         {EXPERIENCE.map((item, i) => (
-          <Reveal key={item.id} delay={i * 0.05}>
-            <div className="group relative rounded-2xl border border-hairline bg-card/40 p-6 transition-all duration-300 hover:border-primary/50 hover:bg-card/75 sm:p-8">
-              <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:gap-7">
-                {/* Official Brand Logo Badge */}
-                <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border border-hairline bg-secondary/60 p-2.5 shadow-inner transition-transform duration-300 group-hover:scale-105 group-hover:border-primary/40 sm:h-20 sm:w-20">
+          <Reveal key={item.id} delay={(i % 2) * 0.04}>
+            <div className="group relative flex h-full flex-col justify-between rounded-xl border border-hairline bg-card/40 p-4 transition-all duration-300 hover:border-primary/50 hover:bg-card/75 sm:p-5">
+              <div className="flex items-start gap-4">
+                {/* Compact Brand Logo Badge */}
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-hairline bg-secondary/60 p-2 shadow-inner transition-transform duration-300 group-hover:scale-105 group-hover:border-primary/40">
                   {item.logo ? (
                     <img
                       src={item.logo}
@@ -25,46 +25,43 @@ export function Experience() {
                       loading="lazy"
                     />
                   ) : (
-                    <span className="font-display text-lg font-bold tracking-wider text-primary">
+                    <span className="font-display text-sm font-bold tracking-wider text-primary">
                       {item.company.slice(0, 2).toUpperCase()}
                     </span>
                   )}
                 </div>
 
-                {/* Role, Company, Period & Deliverables */}
-                <div className="flex-1">
-                  <div className="flex flex-col justify-between gap-1 sm:flex-row sm:items-baseline">
-                    <div>
-                      <h3 className="display text-2xl font-bold tracking-tight text-foreground transition-colors group-hover:text-primary sm:text-3xl">
-                        {item.company}
-                      </h3>
-                      <p className="mt-1 font-serif text-base italic text-muted-foreground sm:text-lg">
-                        {item.role}
-                      </p>
-                    </div>
-                    <span className="eyebrow self-start sm:self-auto text-xs sm:text-sm">
+                {/* Role, Company & Period */}
+                <div className="min-w-0 flex-1">
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
+                    <h3 className="display text-lg font-bold tracking-tight text-foreground transition-colors group-hover:text-primary sm:text-xl">
+                      {item.company}
+                    </h3>
+                    <span className="eyebrow shrink-0 text-[10px]">
                       {item.period}
                     </span>
                   </div>
-
-                  <p className="mt-3.5 text-sm leading-relaxed text-muted-foreground sm:text-base">
+                  <p className="mt-0.5 font-serif text-sm italic text-muted-foreground">
+                    {item.role}
+                  </p>
+                  <p className="mt-2 text-xs leading-relaxed text-muted-foreground sm:text-sm">
                     {item.description}
                   </p>
-
-                  {item.tags && item.tags.length > 0 && (
-                    <div className="mt-4 flex flex-wrap gap-2">
-                      {item.tags.map((tag) => (
-                        <span
-                          key={tag}
-                          className="rounded-full border border-hairline bg-secondary/40 px-3 py-1 text-xs font-medium text-foreground/80 transition-colors group-hover:border-primary/30"
-                        >
-                          {tag}
-                        </span>
-                      ))}
-                    </div>
-                  )}
                 </div>
               </div>
+
+              {item.tags && item.tags.length > 0 && (
+                <div className="mt-3.5 flex flex-wrap gap-1.5 border-t border-hairline/70 pt-3">
+                  {item.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="rounded-full border border-hairline bg-secondary/40 px-2.5 py-0.5 text-[11px] font-medium text-foreground/80 transition-colors group-hover:border-primary/30"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              )}
             </div>
           </Reveal>
         ))}
