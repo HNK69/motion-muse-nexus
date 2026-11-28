@@ -45,7 +45,7 @@ export function Hero() {
 
           <Lines
             as="h1"
-            lines={["H N Krupaal", "Cinematic", "AI & Reels", "Editor"]}
+            lines={["H N Krupaal", "Film & Reel", "Creative", "Editor"]}
             className="display text-[clamp(3rem,13vw,13rem)]"
             delay={0.25}
           />

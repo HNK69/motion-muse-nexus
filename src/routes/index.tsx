@@ -21,7 +21,7 @@ import { Tools } from "@/components/sections/Tools";
 import { Work } from "@/components/sections/Work";
 import { type Project } from "@/data/site";
 
-const TITLE = "H N Krupaal — Cinematic, AI & Reels Video Editor";
+const TITLE = "H N Krupaal — Film & Reel Creative Editor";
 const DESCRIPTION =
   "Cinematic video editor and AI creative. Travel films, commercials, event films, motion graphics and color grading — crafting visuals that people remember.";
 
