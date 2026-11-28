@@ -76,7 +76,7 @@ export type Stat = {
 export const PERSON = {
   name: "H N Krupaal",
   shortName: "HN",
-  title: "Cinematic Video Editor • AI Visual Storyteller",
+  title: "Cinematic · AI · Reels Editor",
   tagline: "Crafting visuals that hold attention and drive reach.",
   subtitle:
     "High-retention commercial reels, brand films, and AI-assisted edits — 620K+ organic views and counting.",

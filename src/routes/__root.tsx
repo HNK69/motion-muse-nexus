@@ -78,14 +78,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "H N Krupaal — Cinematic Video Editor & AI Creative" },
+      { title: "H N Krupaal — Cinematic, AI & Reels Video Editor" },
       {
         name: "description",
         content:
           "Cinematic video editor and AI creative. Travel films, commercials, event films, motion graphics and color grading.",
       },
       { name: "author", content: "H N Krupaal" },
-      { property: "og:title", content: "H N Krupaal — Cinematic Video Editor & AI Creative" },
+      { property: "og:title", content: "H N Krupaal — Cinematic, AI & Reels Video Editor" },
       {
         property: "og:description",
         content:
